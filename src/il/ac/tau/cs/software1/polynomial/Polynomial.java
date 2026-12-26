@@ -11,7 +11,7 @@ public class Polynomial {
 	 * Creates the zero polynomial: p(x) = 0 for every x.
 	 */
 	public Polynomial() {
-	this.coefficients = new double[1];
+		this.coefficients = new double[1];
 	}
 
 	/*
